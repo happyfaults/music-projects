@@ -73,7 +73,7 @@ Style field: NNN characters (limit 1,000) · Exclude: NN · Lyrics field: N,NNN 
 
 ## Notes on the layout
 
-- **The counts line** comes from `python3 tools/check_prompt.py <file>`. It is never an estimate.
+- **The counts line** comes from `uv run tools/check_prompt.py <file>`. It is never an estimate.
 - **Nothing after the lyrics.** Everything below `--- PASTE BELOW THIS LINE ---` gets pasted into Suno, so analysis sections go above `## Lyrics field`.
 - **Variant sets** (several docs differing on purpose, e.g. `Song-v3A` … `Song-v3D`) get a `Song-v3-index.md` with a table of what each doc varies. Docs that differ in only one column can be compared directly.
 - **Older docs** use other headings (`# Style`, `## Exclude Style`, `# Lyrics`, "Audience Influence Reference"). The check script still reads them. New docs use the headings above.

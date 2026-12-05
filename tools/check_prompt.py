@@ -2,7 +2,7 @@
 """Check Suno prompt docs against the hard rules in AGENTS.md / docs/suno-signal-chain.md.
 
 Usage:
-    python3 tools/check_prompt.py <doc.md> [<doc.md> ...]
+    uv run tools/check_prompt.py <doc.md> [<doc.md> ...]
 
 For each doc it extracts the Style, Exclude Styles and Lyrics fields, prints a
 counts line ready to paste into the doc, and lists ERROR / WARN findings.

@@ -19,6 +19,7 @@ The signal chain was last revised **12 Sep 2026** and says to re-check when Suno
 AGENTS.md, CLAUDE.md          this protocol (CLAUDE.md imports this file)
 docs/                         signal-chain guide, prompt-doc template
 tools/check_prompt.py         field counts + rule check for prompt docs
+pyproject.toml, uv.lock       Python env for tools/ (uv, Python 3.12 via .python-version)
 <project>/README.md           project facts: voices, references, album notes
 <project>/<album>/lyrics/     seeds and prompt docs
 <project>/<album>/refs        symlink to reference audio (gitignored)
@@ -40,7 +41,7 @@ Current project: `sophia/` (see `sophia/README.md`).
 3. **Change one variable per version when testing** (the signal chain's own rule). If the user asks for several changes at once, do them, and say they can't be told apart in the render.
 4. **Run the check before handing over:**
    ```
-   python3 tools/check_prompt.py <doc.md>
+   uv run tools/check_prompt.py <doc.md>
    ```
    Paste its counts line into the doc. Fix every ERROR. Mention any WARN you leave in place and why.
 5. **Report what you changed** and the check result, with confidence tiers (see below).
@@ -71,6 +72,13 @@ From `docs/suno-signal-chain.md`. The check script catches the ones marked ✓.
 
 - **Never run `git clean` with `-x` or `-X`**, and never `rm -rf` on `refs` or `music-assets`. The reference audio is irreplaceable and git can't restore it.
 - Commit only when the user asks. Don't commit audio, logs or anything gitignored.
+
+## Python tools
+
+- Run every script in `tools/` with **`uv run tools/<script>.py`**. uv uses the project's `.venv` (Python 3.12, pinned in `.python-version`), creating or syncing it if needed. Don't call `python3` directly: on this machine that is miniconda 3.10.
+- Add dependencies with `uv add <package>`. It updates `pyproject.toml` and `uv.lock`; commit both. Never `pip install` into `.venv`.
+- Python stays on 3.12 because audio libraries (librosa → numba) support new Python releases late.
+- In a sandboxed session, uv needs write access to its cache (`~/.cache/uv`). If uv fails with "Operation not permitted", that is the sandbox, not the project.
 
 ## Measurements
 

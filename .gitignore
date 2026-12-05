@@ -9,6 +9,9 @@
 # Tool logs (chroma MCP writes here)
 logs/
 
+# Python (uv): .venv is rebuilt by `uv sync`
+.venv/
+
 # OS / editor noise
 .DS_Store
 __pycache__/
