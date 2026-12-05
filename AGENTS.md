@@ -36,6 +36,7 @@ Current project: `catalog/sophia/` (see `catalog/sophia/README.md`). New project
 ## File naming
 
 - **Seeds** are the user's raw inputs: `Song-Title-seed.md`. Older seeds use `-1`, `-orig`, `-original` or have no suffix.
+- **A seed names its reference render** as `refs/<exact filename>.wav`, under an `## Audio Influence Reference` heading (older seeds say "Audience Influence Reference"). Use that render. If a seed has none, or the file isn't in `refs/`, stop and ask the user; don't pick one yourself.
 - **Prompt docs** are agent output: `Song-Title-vN.md`. The `# Title — vN` heading must match the filename's N.
 - **Variant sets** use letters (`Song-Title-v3A.md` … `-v3D.md`) plus a `Song-Title-v3-index.md` table of what each varies.
 - To find the next N, look at both the filenames and the headings of the existing docs for that song. Older docs don't always agree with each other.
