@@ -6,7 +6,7 @@ Blocks the commit when, among the staged files:
   1. any audio file or anything under a refs/ folder is staged (gitignored, but `git add -f` gets past that);
   2. a staged prompt doc (`<project>/**/lyrics/<Song>-v<N>[letter].md`) fails tools/check_prompt.py.
      The staged content is checked, not the working copy. Older docs with other names are not checked:
-     they predate the rules and are never edited;
+     they predate the rules and are never edited. Pure renames (e.g. moving a folder) are not re-checked;
   3. tools/, tests/, pyproject.toml or uv.lock changed and `pytest` fails.
 
 Run by hand: uv run tools/precommit.py
@@ -42,9 +42,30 @@ def needs_pytest(paths: list[str]) -> bool:
 
 def staged_paths(repo: Path) -> list[str]:
     out = subprocess.run(
-        ["git", "diff", "--cached", "--name-only", "--diff-filter=ACMR", "-z"],
+        ["git", "diff", "--cached", "--name-status", "--diff-filter=ACMR", "-M", "-z"],
         cwd=repo, check=True, capture_output=True).stdout.decode()
-    return [p for p in out.split("\0") if p]
+    return parse_name_status(out)
+
+
+def parse_name_status(raw: str) -> list[str]:
+    """Staged paths whose content changed, from `git diff --name-status -z`.
+
+    A pure rename (R100) is skipped: moving a folder must not re-check old docs
+    whose content is untouched. A rename with edits (R<100) or a copy yields its new path.
+    """
+    fields = [f for f in raw.split("\0") if f]
+    paths, i = [], 0
+    while i < len(fields):
+        status = fields[i]
+        if status[0] in "RC":
+            new = fields[i + 2]
+            if status != "R100":
+                paths.append(new)
+            i += 3
+        else:
+            paths.append(fields[i + 1])
+            i += 2
+    return paths
 
 
 def staged_text(repo: Path, path: str) -> str:

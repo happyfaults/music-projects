@@ -244,7 +244,7 @@ def test_main_exit_codes(tmp_path, capsys):
 
 def test_embers_v6_counts_match_its_recorded_counts():
     """Embers-Homecoming-6 records 771 / 85 / 4,712, counted when it was written."""
-    path = REPO / "sophia/ost/lyrics/Embers-Homecoming-6.md"
+    path = REPO / "catalog/sophia/ost/lyrics/Embers-Homecoming-6.md"
     counts, errors, _ = cp.check(path)
     assert "Style field: 771 characters" in counts
     assert "Exclude: 85" in counts

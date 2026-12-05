@@ -7,7 +7,7 @@ This repo holds song lyrics and Suno prompts. Agents turn the user's lyrics and 
 1. **The user's instructions in the conversation.**
 2. **`docs/suno-signal-chain.md`**: how Suno v6 prompts are written, with an evidence ledger. Read it before writing or revising any prompt doc.
 3. **`docs/prompt-doc-template.md`**: the file layout every prompt doc uses.
-4. **Recent prompt docs** (e.g. `sophia/ost/lyrics/Embers-Homecoming-6.md`, `Truth-or-Dare-3A.md`) as worked examples of tone and depth.
+4. **Recent prompt docs** (e.g. `catalog/sophia/ost/lyrics/Embers-Homecoming-6.md`, `Truth-or-Dare-3A.md`) as worked examples of tone and depth.
 
 Seeds and older docs are **inputs, not models**. Many contain patterns the signal chain retired (`[QUALITY: MAX]` tags, artist names, pinned BPM). Never copy those forward.
 
@@ -25,12 +25,13 @@ tools/precommit.py            pre-commit checks; .githooks/pre-commit calls it
 pyproject.toml, uv.lock       Python env for tools/ (uv, Python 3.12 via .python-version)
 tests/                        pytest tests, one test_<tool>.py per script in tools/
 tmp/                          all scratch work (gitignored)
-<project>/README.md           project facts: voices, references, album notes
-<project>/<album>/lyrics/     seeds and prompt docs
-<project>/<album>/refs        symlink to reference audio (gitignored)
+catalog/                      all music projects, one folder each
+catalog/<project>/README.md   project facts: voices, references, album notes
+catalog/<project>/<album>/lyrics/  seeds and prompt docs
+catalog/<project>/<album>/refs     symlink to reference audio (gitignored)
 ```
 
-Current project: `sophia/` (see `sophia/README.md`).
+Current project: `catalog/sophia/` (see `catalog/sophia/README.md`). New projects go in `catalog/<project>/` with the same shape.
 
 ## File naming
 
@@ -68,7 +69,7 @@ From `docs/suno-signal-chain.md`. The check script catches the ones marked ✓.
 
 ## Reference audio
 
-- Reference renders live outside the repo in `~/happyfaults/music-assets/<project>/` and are symlinked in as `<project>/<album>/refs`. They are **gitignored** and are not in git, worktrees or clones.
+- Reference renders live outside the repo in `~/happyfaults/music-assets/<project>/` and are symlinked in as `catalog/<project>/<album>/refs`. They are **gitignored** and are not in git, worktrees or clones.
 - In docs, cite audio as **`refs/<exact filename>.wav`**, relative to the album folder. Never use absolute `/Users/...` paths (✓ warns).
 - `refs/` holds thousands of files. Look files up by name (`ls refs/ | grep -i "song title"`). Don't list, glob, `find` or `du` the whole folder. Claude Code's Glob does not skip gitignored paths.
 - Never modify, move or delete anything under `refs/`.
@@ -138,9 +139,9 @@ New tools, new rules that change what passes or fails, and changes touching `ref
 Reference measurements belong in the doc's `## Measured from the reference render` block. They are for checking renders, never for the style field.
 
 ```
-uv run tools/measure_audio.py "sophia/ost/refs/<file>.wav"              # markdown block, ready to paste
-uv run tools/measure_audio.py "sophia/ost/refs/<file>.wav" --window 15  # plus a per-15-second table
-uv run tools/measure_audio.py "sophia/ost/refs/<file>.wav" --json
+uv run tools/measure_audio.py "catalog/sophia/ost/refs/<file>.wav"              # markdown block, ready to paste
+uv run tools/measure_audio.py "catalog/sophia/ost/refs/<file>.wav" --window 15  # plus a per-15-second table
+uv run tools/measure_audio.py "catalog/sophia/ost/refs/<file>.wav" --json
 ```
 
 Run it from the repo root. The block it prints cites the file as `refs/<file>.wav`, the form docs use.
