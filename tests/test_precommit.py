@@ -4,6 +4,7 @@ Run: uv run pytest
 """
 from __future__ import annotations
 
+import shutil
 import subprocess
 import sys
 from pathlib import Path
@@ -35,8 +36,32 @@ def git(repo: Path, *args: str) -> str:
 
 @pytest.fixture
 def repo(tmp_path):
-    git(tmp_path, "init", "-q")
-    return tmp_path
+    """A throwaway git repo, removed again at teardown.
+
+    Skips where git can't write .git/config (Claude Code's sandbox protects every
+    .git/config). Removing the repo in the same process that made it keeps tmp/pytest
+    deletable for later runs, sandboxed or not.
+    """
+    work = tmp_path / "work"
+    work.mkdir()
+    # --template= keeps the user's global init.templatedir out of test repos.
+    r = subprocess.run(["git", "init", "-q", "--template="], cwd=work, capture_output=True, text=True)
+    if r.returncode != 0:
+        shutil.rmtree(work, ignore_errors=True)
+        if "Operation not permitted" in r.stderr:
+            pytest.skip("sandbox blocks writing .git/config; run outside the sandbox to cover this")
+        raise RuntimeError(r.stderr)
+    yield work
+    shutil.rmtree(work, ignore_errors=True)
+
+
+@pytest.fixture
+def fake_index(monkeypatch, tmp_path):
+    """Stand-in for the git index: {path: staged text}. No git repo needed."""
+    index: dict[str, str] = {}
+    monkeypatch.setattr(pc, "staged_paths", lambda repo: list(index))
+    monkeypatch.setattr(pc, "staged_text", lambda repo, path: index[path])
+    return index
 
 
 def stage(repo: Path, path: str, text: str = "x", force: bool = False) -> None:
@@ -79,7 +104,31 @@ def test_needs_pytest(paths, expected):
     assert pc.needs_pytest(paths) is expected
 
 
-# --- run() against a real index -----------------------------------------------
+# --- run() without git (always runs, sandbox or not) ---------------------------
+
+def test_fake_index_bad_doc_blocks(fake_index, tmp_path, capsys):
+    fake_index["sophia/ost/lyrics/Song-v2.md"] = BAD_DOC
+    assert pc.run(tmp_path) == 1
+    assert "Song-v2.md: style: mentions BPM" in capsys.readouterr().out
+
+
+def test_fake_index_good_doc_and_audio(fake_index, tmp_path, capsys):
+    fake_index["sophia/ost/lyrics/Song-v2.md"] = GOOD_DOC
+    assert pc.run(tmp_path) == 0
+    fake_index["sophia/ost/take.wav"] = "RIFF"
+    assert pc.run(tmp_path) == 1
+    assert "take.wav" in capsys.readouterr().out
+
+
+def test_fake_index_pytest_trigger(fake_index, tmp_path):
+    fail = [sys.executable, "-c", "raise SystemExit(1)"]
+    fake_index["AGENTS.md"] = "rules"
+    assert pc.run(tmp_path, pytest_cmd=fail) == 0
+    fake_index["tools/x.py"] = "print(1)"
+    assert pc.run(tmp_path, pytest_cmd=fail) == 1
+
+
+# --- run() against a real index (skips where git can't write config) -----------------------------------------------
 
 def test_clean_commit_passes(repo, capsys):
     stage(repo, "sophia/ost/lyrics/Song-v2.md", GOOD_DOC)
