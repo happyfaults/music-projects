@@ -18,7 +18,7 @@ The signal chain was last revised **12 Sep 2026** and says to re-check when Suno
 ```
 AGENTS.md, CLAUDE.md          this protocol (CLAUDE.md imports this file)
 docs/                         signal-chain guide, prompt-doc template
-docs/plans/                   specs for tools and larger changes (tracked in GitHub issues)
+docs/plans/ISSUE-<N>/         spec, execution plan, evidence per issue (template: docs/plans/_template/)
 tools/check_prompt.py         field counts + rule check for prompt docs
 tools/measure_audio.py        tempo, key, tuning etc. of a reference render (librosa)
 tools/precommit.py            pre-commit checks; .githooks/pre-commit calls it
@@ -109,12 +109,21 @@ Tools change by red → green → refactor:
 
 New tools, new rules that change what passes or fails, and changes touching `refs/` or git hooks start with a plan. One-line fixes and doc edits don't.
 
-- **The spec** lives in `docs/plans/YYYY-MM-DD-<slug>.md`, from `docs/plans/_template.md`. It holds the problem, interface, acceptance tests, what's out of scope and open questions.
-- **The tracking** lives in a GitHub issue on `happyfaults/music-projects`: status, discussion, decisions. The plan names its issue (`Issue: #N`). The issue body links the plan file and lists the acceptance tests as a checklist.
+- **Create the issue first.** It gives the work its number. Then copy `docs/plans/_template/` to `docs/plans/ISSUE-<N>/`, where N is the GitHub issue number with no padding.
+- **One folder per issue**:
+  - `README.md` links the issue and indexes the files.
+  - `spec.md` covers what and why: problem, interface, acceptance tests (AT1, AT2, …), out of scope, open questions.
+  - `execution-plan.md` covers how: ordered red → green steps, each tied to an acceptance test.
+  - `evidence.md` is the proof: the red and green runs, mutation checks, real-data checks and the final suite, each labelled with its confidence tier.
+  - Add other files only when they earn their place, e.g. `research.md`, or measurements too big for `evidence.md`.
+- **The tracking** lives in the GitHub issue on `happyfaults/music-projects`: status, discussion, decisions. The issue body links `docs/plans/ISSUE-<N>/` and lists the acceptance tests as a checklist.
 - **The user approves the plan** (in chat or on the issue) **before code is written.** The acceptance tests become the first red tests, one for one.
 - Commits reference the issue (`Refs #N`). The last one closes it (`Closes #N`).
-- When the spec changes during the work, edit the plan file and note the change on the issue. Don't keep a status field in the plan; the issue is the status.
-- **Check the GitHub account first.** Before any `gh` command that writes (create an issue, comment, close), run `gh api user --jq .login`. It must print `happyfaults`. If it prints anything else, stop and tell the user. Never post from another account.
+- When the spec changes during the work, edit `spec.md` (under *Changes to this spec*) and note the change on the issue. Don't keep a status field in the folder; the issue is the status.
+- Fill `evidence.md` as you go, not afterwards. A step isn't done until its evidence is recorded.
+- **Run every `gh` command through direnv**: `direnv exec . gh …`. `.envrc` sets `GH_TOKEN` for the happyfaults account from the macOS keychain (item `gh-token-happyfaults`). A plain `gh` in a non-interactive shell skips direnv and falls back to the machine's default login, which is the business account.
+- **Check the GitHub account first.** Before any `gh` command that writes (create an issue, comment, close), run `direnv exec . gh api user --jq .login`. It must print `happyfaults`. If it prints anything else, or direnv reports the keychain item missing, stop and tell the user. Never post from another account.
+- Never print, echo or log `GH_TOKEN`, and never write a token into any file.
 
 ## Temporary files
 
