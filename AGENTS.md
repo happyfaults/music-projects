@@ -18,9 +18,13 @@ The signal chain was last revised **12 Sep 2026** and says to re-check when Suno
 ```
 AGENTS.md, CLAUDE.md          this protocol (CLAUDE.md imports this file)
 docs/                         signal-chain guide, prompt-doc template
+docs/plans/                   specs for tools and larger changes (tracked in GitHub issues)
 tools/check_prompt.py         field counts + rule check for prompt docs
+tools/measure_audio.py        tempo, key, tuning etc. of a reference render (librosa)
+tools/precommit.py            pre-commit checks; .githooks/pre-commit calls it
 pyproject.toml, uv.lock       Python env for tools/ (uv, Python 3.12 via .python-version)
 tests/                        pytest tests, one test_<tool>.py per script in tools/
+tmp/                          all scratch work (gitignored)
 <project>/README.md           project facts: voices, references, album notes
 <project>/<album>/lyrics/     seeds and prompt docs
 <project>/<album>/refs        symlink to reference audio (gitignored)
@@ -73,22 +77,71 @@ From `docs/suno-signal-chain.md`. The check script catches the ones marked ✓.
 
 - **Never run `git clean` with `-x` or `-X`**, and never `rm -rf` on `refs` or `music-assets`. The reference audio is irreplaceable and git can't restore it.
 - Commit only when the user asks. Don't commit audio, logs or anything gitignored.
+- **The pre-commit hook** (`.githooks/pre-commit` → `tools/precommit.py`) blocks a commit that stages audio or `refs/`, a prompt doc (`lyrics/<Song>-vN.md`) failing `check_prompt.py`, or code changes with failing tests. Enable it once per clone: `git config core.hooksPath .githooks`.
+- **Never bypass the hook** (`--no-verify`). If it blocks, fix the cause. Only the user may decide to skip it.
 
 ## Python tools
 
 - Run every script in `tools/` with **`uv run tools/<script>.py`**. uv uses the project's `.venv` (Python 3.12, pinned in `.python-version`), creating or syncing it if needed. Don't call `python3` directly: on this machine that is miniconda 3.10.
 - Add dependencies with `uv add <package>`. It updates `pyproject.toml` and `uv.lock`; commit both. Never `pip install` into `.venv`.
-- **Every script in `tools/` ships with tests** in `tests/test_<script>.py`, in the same change. A new rule, check or option gets a test that fails without it. A bug fix gets a regression test.
+- **Every script in `tools/` ships with tests** in `tests/test_<script>.py`, in the same change. Write them test-first (see *Test-driven development* below).
   - Run `uv run pytest` before handing over or committing, and report the result. Don't commit with failing tests.
   - Tests use small inline fixtures written to `tmp_path`. Never read or write `refs/` audio in tests. For audio tools, generate short signals (e.g. a click track at a known tempo, a sine at a known pitch) with numpy.
   - Assert exact values where the tool is deterministic. A regression test against a real doc in the repo is fine when that doc is a finished version (finished versions are never edited).
-  - After writing a test, break the code once on purpose and confirm the test fails, so it isn't passing vacuously.
+  - A test added to code that already exists hasn't been seen red. Break the code once on purpose, confirm the test fails, then restore it.
 - Python stays on 3.12 because audio libraries (librosa → numba) support new Python releases late.
 - In a sandboxed session, uv needs write access to its cache (`~/.cache/uv`). If uv fails with "Operation not permitted", that is the sandbox, not the project.
 
+## Test-driven development
+
+Tools change by red → green → refactor:
+
+1. **Red.** Write the test for the new behaviour first: a new check, option or output field. For a bug, write a test that reproduces it. Run `uv run pytest` and **see it fail for the right reason** (an assertion, not an import error or typo).
+2. **Green.** Write the least code that makes it pass. Run the whole suite.
+3. **Refactor.** Clean up only while everything is green, and rerun after each change.
+
+- Decide what counts as correct before writing code: the exact value, or the tolerance and why. Example: tuning is ±3 cents because that is the estimator's measured precision, not a guess.
+- One behaviour per cycle. Don't batch several features under one red.
+- Report each cycle briefly: the failing test, then the passing run.
+- Exempt: doc-only changes and lyrics/prompt docs (those are checked by `check_prompt.py`, not by TDD).
+
+## Plans and issues
+
+New tools, new rules that change what passes or fails, and changes touching `refs/` or git hooks start with a plan. One-line fixes and doc edits don't.
+
+- **The spec** lives in `docs/plans/YYYY-MM-DD-<slug>.md`, from `docs/plans/_template.md`. It holds the problem, interface, acceptance tests, what's out of scope and open questions.
+- **The tracking** lives in a GitHub issue on `happyfaults/music-projects`: status, discussion, decisions. The plan names its issue (`Issue: #N`). The issue body links the plan file and lists the acceptance tests as a checklist.
+- **The user approves the plan** (in chat or on the issue) **before code is written.** The acceptance tests become the first red tests, one for one.
+- Commits reference the issue (`Refs #N`). The last one closes it (`Closes #N`).
+- When the spec changes during the work, edit the plan file and note the change on the issue. Don't keep a status field in the plan; the issue is the status.
+- **Check the GitHub account first.** Before any `gh` command that writes (create an issue, comment, close), run `gh api user --jq .login`. It must print `happyfaults`. If it prints anything else, stop and tell the user. Never post from another account.
+
+## Temporary files
+
+- **All scratch work goes in the repo's `tmp/`** (gitignored): intermediate files, generated drafts, test runs, downloads to inspect. Use a subfolder per task, e.g. `tmp/<task>/`.
+- **Never** use the system temp folders (`/tmp`, `$TMPDIR`, `/var/folders/…`), a session scratchpad, or loose temp files anywhere else in the repo.
+- Code follows the same rule: tools write scratch files under `<repo>/tmp/` and remove them when done (see `tools/precommit.py`). pytest's `tmp_path` is set to `tmp/pytest` in `pyproject.toml`, so run pytest from the repo root.
+- Files meant for the user to copy elsewhere (e.g. a settings file) are generated into `tmp/`, followed by the exact `cp` command.
+- `tmp/` is disposable. Never keep anything there that matters; deliverables go in their proper folder.
+
 ## Measurements
 
-Reference measurements (tempo, key, tuning, beat-grid CV, length) belong in the doc's `## Measured from the reference render` block, labelled with the source file and method. They are for checking renders, never for the style field. The repo has no measurement script yet. Say which tool and method you used for each figure, and say when two methods disagree.
+Reference measurements belong in the doc's `## Measured from the reference render` block. They are for checking renders, never for the style field.
+
+```
+uv run tools/measure_audio.py "sophia/ost/refs/<file>.wav"              # markdown block, ready to paste
+uv run tools/measure_audio.py "sophia/ost/refs/<file>.wav" --window 15  # plus a per-15-second table
+uv run tools/measure_audio.py "sophia/ost/refs/<file>.wav" --json
+```
+
+Run it from the repo root. The block it prints cites the file as `refs/<file>.wav`, the form docs use.
+
+- It uses librosa's defaults (22,050 Hz, hop 512), the same as the older Sophia measurements, so new and old figures compare directly. Tempos fall on librosa's grid (… 136.0, 129.2, 123.0 …).
+- **Tempo:** two methods (beat tracker and onset autocorrelation). When they don't agree, report both. "double/half" is the usual octave ambiguity: decide by ear and genre.
+- **Tuning** is good to about ±3 cents, and an in-tune tone reads +1. Treat |tuning| ≤ 3 as in tune.
+- **Key** comes from Krumhansl-Kessler profiles on the harmonic layer. When the runner-up's score is close, say so and verify by ear. Never put a measured key in the style field.
+- **Percussive share** here is energy after HPSS. Older docs used a different definition (e.g. Neti Neti v5-4: 30.4% old, 41% here), so don't compare across the two.
+- Anything outside the tool (sub-bass band shares, section timings) is still allowed. Say which tool and method produced it.
 
 ## Confidence on claims
 

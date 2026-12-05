@@ -9,6 +9,12 @@
 # Tool logs (chroma MCP writes here)
 logs/
 
+# All scratch work (AGENTS.md: temp files go here, nowhere else)
+tmp/
+
+# Personal Claude Code settings
+.claude/settings.local.json
+
 # Python (uv): .venv is rebuilt by `uv sync`
 .venv/
 

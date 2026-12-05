@@ -2,7 +2,10 @@
 name = "music-projects"
 version = "0.1.0"
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "librosa>=1.0.1",
+    "soundfile>=0.14.0",
+]
 
 [dependency-groups]
 dev = [
@@ -12,6 +15,10 @@ dev = [
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 pythonpath = ["tools"]
+# tmp_path lives under the repo's tmp/, never the system temp folder (AGENTS.md)
+addopts = "--basetemp=tmp/pytest"
 
 [tool.pyright]
 extraPaths = ["tools"]
+venvPath = "."
+venv = ".venv"
