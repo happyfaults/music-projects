@@ -1,7 +1,7 @@
 # Let it Slide (Afro-pop) — v2 (rhythm identity measured, ending tagged)
 
 ## Audience Influence Reference
-`/Users/kt/Downloads/sophia-ost/Let it Slide (Beyonce_Rihanna) 1.wav`
+`refs/Let it Slide (Beyonce_Rihanna) 1.wav`
 
 ## Style of Music field
 Fierce and seductive, confident with swagger, buoyant and relentless at one steady tempo, uptempo Afro-pop and dancehall fusion with a heavily syncopated off-beat groove, shaker and hand percussion driving the rhythm over a light kick, powerful soulful female lead with layered harmonies and vocal runs, group chant answers on every hook line, plucked melodic hook and warm synth pads, deep rolling bass, bright mid-forward mix, crisp percussion up top, punchy transients, glossy club-ready production, Afro-pop dancehall R&B

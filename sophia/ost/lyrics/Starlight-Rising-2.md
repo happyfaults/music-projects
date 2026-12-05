@@ -1,7 +1,7 @@
 # Starlight Rising — v2 (We the Light Anthem)
 
 ## Audience Influence Reference
-`/Users/kt/Downloads/sophia-ost/Starlight Rising (We the Light Anthem).wav`
+`refs/Starlight Rising (We the Light Anthem).wav`
 
 ## Style of Music field
 Euphoric and rebellious, uplifting and empowering, a driving hyperpop dance anthem in C minor, massive 808 sub-bass and distorted bass, a punchy kick and crisp claps cutting through, glitchy synths and sparkling synth arpeggios, glitchy vocal chops, fierce female rap verses with sharp delivery, ethereal layered sung hooks, huge cinematic choir drops and angelic choir swells on the choruses, worldbeat percussion, euphoric build-ups into big drops, chantable call-and-response hooks, glowing neon production, bright glossy top end, vocals crisp and upfront, futuristic yet soulful

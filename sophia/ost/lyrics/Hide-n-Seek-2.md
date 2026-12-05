@@ -1,7 +1,7 @@
 # Hide and Seek — v2 (studio soul band, raw female rap, intro matched to the reference)
 
 ## Audience Influence Reference
-`/Users/kt/Downloads/sophia-ost/Hide and Seek (5.5) 1-2.wav` (a v5.5 render)
+`refs/Hide and Seek (5.5) 1-2.wav` (a v5.5 render)
 
 **Cut short:** this generation never reached the final chorus or the outro. Its last 23 seconds are the warbling intro vocal coming back, and then the file stops mid-phrase (see below). You're regenerating for a full track, so use this render for the intro, the groove and the sound, not for the ending.
 

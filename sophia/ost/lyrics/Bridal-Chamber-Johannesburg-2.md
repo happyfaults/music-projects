@@ -1,7 +1,7 @@
 # Bridal Chamber (Johannesburg) — v2 (style matched to the reference render)
 
 ## Audience Influence Reference
-`/Users/kt/Downloads/sophia-ost/Bridal Chamber (Tyla-style Gold) 1.wav`
+`refs/Bridal Chamber (Tyla-style Gold) 1.wav`
 
 ## Style of Music field
 Euphoric and devotional, warm and weightless, silky mid-tempo amapiano pop at 113 BPM in E-flat major, pitched plucky log-drum bass and dreamy sustained synth pads, silky smooth female lead vocal with soft conversational phrasing, layered vocal stacks and group chant answers, lush strings and a choir entering on the final chorus, deep round low end sitting forward, warm dark mid-forward mix, smooth and unhurried with very little top-end grit, hushed intro opening out into full choruses, South African amapiano pop

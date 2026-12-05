@@ -1,6 +1,6 @@
 # Audience Influence Reference
 
-'/Users/kt/Downloads/sophia-ost/I Felt You.wav'
+'refs/I Felt You.wav'
 
 # Style
 

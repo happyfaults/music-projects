@@ -1,6 +1,6 @@
 # Audience Influence Track
 
-'/Users/kt/Downloads/sophia-ost/Neti Neti v5-1.wav'
+'refs/Neti Neti v5-1.wav'
 
 # Style
 

@@ -1,7 +1,7 @@
 # Nobodies (TS) — v2 (studio band, real instruments)
 
 ## Audience Influence Reference
-`/Users/kt/Downloads/sophia-ost/Nobodies V5 (TRACK 2-2) 3.wav`
+`refs/Nobodies V5 (TRACK 2-2) 3.wav`
 
 ## Style of Music field
 Dark and seductive, hypnotic and menacing, heavy stomping mid-tempo grunge rock in E-flat minor played by a real four-piece band tracked together in the studio, thunderous hard-hitting acoustic drums front and center with a pounding kick and a huge cracking snare, explosive tom fills announcing every chorus, a hypnotic fingered electric bass riff locked to the kick, thick down-tuned electric guitars through cranked tube amps doubled left and right, dark seductive baritone male lead, raw and unpolished, crooning low in the verses and roaring full-throated on the choruses, gang-vocal shouts, quiet brooding verses exploding into loud choruses, human feel slightly behind the beat, booming room-mic'd drums in a big wooden studio room, gated-reverb tom fills, open crashing cymbals, warm analog tape, anthemic alternative rock

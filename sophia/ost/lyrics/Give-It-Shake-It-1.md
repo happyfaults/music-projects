@@ -1,6 +1,6 @@
 # Audience Influence Reference
 
-'/Users/kt/Downloads/sophia-ost/Give it, Shake it (Hook) V8-1 (V2-8).wav'
+'refs/Give it, Shake it (Hook) V8-1 (V2-8).wav'
 
 # Style
 

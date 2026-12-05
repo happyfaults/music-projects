@@ -1,7 +1,7 @@
 # Protest with Love — v2 (signal chain: quality, fidelity, realism)
 
 ## Audience Influence Reference
-`/Users/kt/Downloads/sophia-ost/Protest with Love (Supernova) V9-1 (V2-1) (Cover) 3.wav`
+`refs/Protest with Love (Supernova) V9-1 (V2-1) (Cover) 3.wav`
 
 ## Style of Music field
 Studio recording, euphoric yet heartbreaking, uplifting and hopeful, a cinematic hyperpop anthem with a half-time feel, solo female lead with a raw emotional voice, breathy and fragile in the verses, soaring into a powerful belt with a cracking emotional break on the choruses, natural vibrato and audible breaths, slow sung melodies throughout, catchy singalong hooks, big hyperpop drops led by shimmering synths and glitchy 808s with a tight controlled low end, a pulsing synth, punchy kick and snare cutting through, subtle string swells low in the mix, ad-libs on the later choruses, gang-vocal chants recorded in the studio, vocals crisp and upfront, bright airy top end, wide stereo, polished modern pop

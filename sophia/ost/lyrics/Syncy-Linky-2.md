@@ -1,7 +1,7 @@
 # Syncy-Linky — v2 (duet described, not name-dropped)
 
 ## Audience Influence Reference
-`/Users/kt/Downloads/sophia-ost/Syncy-Linky 1-.wav`
+`refs/Syncy-Linky 1-.wav`
 
 ## Style of Music field
 Flirtatious and euphoric, romantic chemistry, buoyant and relentless at one steady tempo, uptempo synth-pop duet in A minor, a bright plucked synth hook looping every eight bars over a punchy four-on-the-floor kick, light airy female lead — breathy, playful, conversational, restrained — alternating whole verses with a smooth confident male tenor who sings with easy runs and falsetto flicks, the two harmonising together on every chorus and trading call-and-response in the bridge, bright top-heavy mix with a lot of air, tight controlled low end, punchy transients, tightly compressed and loud, glossy radio-ready production, electro-pop dance duet

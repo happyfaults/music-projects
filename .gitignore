@@ -1,0 +1,14 @@
+# Reference audio: symlinked in from ~/happyfaults/music-assets/<project>, never committed
+**/ost/refs
+*.wav
+*.mp3
+*.aiff
+*.flac
+*.m4a
+
+# Tool logs (chroma MCP writes here)
+logs/
+
+# OS / editor noise
+.DS_Store
+__pycache__/

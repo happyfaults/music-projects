@@ -1,6 +1,6 @@
 # Audience Influence Reference
 
-/Users/kt/Downloads/sophia-ost/Ember\'s\ Homecoming\ \(V4\)\ 2.wav
+refs/Ember\'s\ Homecoming\ \(V4\)\ 2.wav
 
 # Style
 

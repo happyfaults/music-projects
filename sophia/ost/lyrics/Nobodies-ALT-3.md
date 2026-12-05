@@ -3,7 +3,7 @@
 Alternative to `Nobodies-TS-2.md`. Same chorus and bridge, four verses, heavier 90s-lineage sound. A copy of ALT-2 with the reference changed from V3-4 to V3-1; the style field and section tags are updated to match V3-1.
 
 ## Audience Influence Reference
-'/Users/kt/Downloads/sophia-ost/Nobodies V3-1.wav'
+'refs/Nobodies V3-1.wav'
 
 ## Style of Music field
 Studio recording of a real four-piece rock band, dark and seductive, hypnotic and menacing, heavy grinding mid-tempo 90s grunge with a half-time feel and glam-tinged swagger, fused with modern hard rock, a hypnotic melodic fingered bass line locked to a thunderous hard-hitting acoustic drum kit, thick sludgy down-tuned electric guitars through cranked tube amps with wah-drenched leads and whammy-pedal squeals, dark seductive baritone male lead, raw and sneering, crooning low in the verses and roaring on the choruses, eerie stacked close-harmony backing vocals, quiet brooding verses exploding into loud choruses, drums dropping out for a droning bridge then slamming back in, intensity building across the whole song, human feel slightly behind the beat, vocal forward and clear, biting guitar presence, room-mic'd drums with bright crisp crashing cymbals, warm analog tape, polished modern rock clarity, anthemic alternative metal

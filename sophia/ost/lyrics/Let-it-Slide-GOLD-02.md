@@ -1,7 +1,7 @@
 # Let it Slide (GOLD) — v2 (style matched to the reference render)
 
 ## Audience Influence Reference track
-`/Users/kt/Downloads/sophia-ost/Let is Slide (Drake_Uplift V5) 4.wav`
+`refs/Let is Slide (Drake_Uplift V5) 4.wav`
 
 ## Style of Music field
 Confident and unbothered, breezy feel-good lift, smooth bouncy mid-tempo hip-hop R&B at 96 BPM, deep sliding 808 bass and crisp trap hi-hats with tight snares, laid-back male rap-singing with playful optimistic delivery, group gang vocal answers on every hook line, short repeated chant hook, airy melodic synth chords floating on top, bright top end with a lot of air, sub-heavy but controlled low end, punchy transients, glossy radio-ready mix, verses pulled back and hooks opening out, modern melodic hip-hop R&B

@@ -1,7 +1,7 @@
 # Chosen Ones — v2 (duet declared, style matched to the render)
 
 ## Audience Influence Reference
-`/Users/kt/Downloads/sophia-ost/Chosen Ones (No1 Anthem).wav`
+`refs/Chosen Ones (No1 Anthem).wav`
 
 ## Style of Music field
 Warm and triumphant, hard-won and uplifting, mid-tempo contemporary R&B and hip-hop at 99 BPM in F minor, a melodic electric bass hook carrying the song and clean jazz-voiced electric guitar with long reverb tails, male lead moving between smooth confessional rap and half-sung melody, answered by a dreamy soft-grained female soul voice on the intro, bridge and outro, gospel-influenced choir stacks on the choruses, trap kit with crisp hi-hat rolls and a punchy kick, atmospheric synth pads and occasional orchestral string swells, warm dark mid-forward mix, low end sitting in the bass register rather than the sub, tape-warm and unhurried, glossy radio-ready production, soulful R&B hip-hop

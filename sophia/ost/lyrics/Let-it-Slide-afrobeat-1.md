@@ -1,6 +1,6 @@
 # Audience Influence Reference
 
-'/Users/kt/Downloads/sophia-ost/Let it Slide (Beyonce_Rihanna) 1.wav'
+'refs/Let it Slide (Beyonce_Rihanna) 1.wav'
 
 # Style
 

@@ -1,7 +1,7 @@
 # Bitches Don't Speak — v5 (tempo stability, flexible tempo, piano hook)
 
 ## Audience Influence Reference
-`/Users/kt/Downloads/sophia-ost/Bitches Don't Speak v2-3.wav`
+`refs/Bitches Don't Speak v2-3.wav`
 
 ## Style of Music field
 Fierce and triumphant, swaggering and untouchable, relentless energy held at a steady locked tempo from first bar to last, metronomic and unwavering, uptempo trap with hi-hats rolling in constant sixteenths, a bouncy staccato piano hook looping every two bars and punchy bursting 808s, confident female rapper with sharp wordplay and constant ad-libs, group gang vocal chant answers on every hook line, orchestral string swells under the hooks, the beat never drops to half-time, bright top-heavy mix with a lot of air, tight controlled low end, punchy transients, glossy radio-ready production, modern female trap anthem

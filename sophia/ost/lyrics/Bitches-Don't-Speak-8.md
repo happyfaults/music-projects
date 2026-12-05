@@ -1,7 +1,7 @@
 # Bitches Don't Speak — v8 (no half-time anywhere, Hook cover reference)
 
 ## Audience Influence Reference
-`/Users/kt/Downloads/sophia-ost/Bitches Don't Speak (Hook) v1-1 (Cover) 1.wav`
+`refs/Bitches Don't Speak (Hook) v1-1 (Cover) 1.wav`
 
 ## Style of Music field
 Fierce and uplifting, swaggering with feel-good bounce-back energy, relentless and held at one steady tempo from first bar to last, the beat never drops to half-time in any section, mid-tempo trap-pop with hi-hats rolling in constant sixteenths that never thin out, short triumphant brass stabs looping as the main hook and punchy bursting 808s, confident female rapper with punchy wordplay sliding into melodic hooks, group gang vocal chant answers on every hook line, stacked female harmonies lifting the outro, bright mid-forward mix, tight controlled low end, punchy transients, glossy radio-ready production, modern female rap anthem

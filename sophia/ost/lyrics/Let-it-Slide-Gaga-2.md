@@ -1,7 +1,7 @@
 # Let it Slide (Gaga) — v2 (ending fixed, style matched to the render)
 
 ## Audience Influence Reference
-`/Users/kt/Downloads/sophia-ost/Let it Slide (Gaga) 1.wav`
+`refs/Let it Slide (Gaga) 1.wav`
 
 ## Style of Music field
 Dark and seductive, theatrical and defiant, relentless club energy held at one steady tempo throughout, uptempo dark electropop in E minor with a pounding four-on-the-floor kick, a robotic synth hook looping every four bars and heavy sustained synth bass, theatrical female lead with attitude sliding into seductive rap-sing, layered wordless oh-oh vocal chops answering every hook line, 80s-inspired synth riffs, bright top-heavy mix with a lot of air, tightly compressed and loud, punchy transients, glossy club production, dark electropop dance anthem

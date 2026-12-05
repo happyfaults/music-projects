@@ -1,7 +1,7 @@
 # Give It, Shake It — v2 (sound described, not name-dropped)
 
 ## Audience Influence Reference
-`/Users/kt/Downloads/sophia-ost/Give it, Shake it (Hook) V8-1 (V2-8).wav`
+`refs/Give it, Shake it (Hook) V8-1 (V2-8).wav`
 
 ## Style of Music field
 Cocky and feel-good, playful swagger, bouncy and relentless, strutting mid-tempo melodic pop-rap in B-flat minor with rolling hi-hat triplets, booming 808 sub-bass and a bright plucky synth riff, smooth laid-back male rapper with a conversational charismatic flow and clever wordplay, sliding into sung melodic hooks, stacked gang-vocal chants and hype ad-libs on the choruses, stripped-back verses opening into a hard-hitting drop on every chorus, vocal crisp and forward with clear diction, bright snappy hi-hats, crisp airy top end, tight controlled low end, glossy radio-ready mix, melodic trap

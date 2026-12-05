@@ -1,6 +1,6 @@
 # Audience Influence Reference
 
-'/Users/kt/Downloads/sophia-ost/Nobodies V3-4.wav'
+'refs/Nobodies V3-4.wav'
 
 # Style
 

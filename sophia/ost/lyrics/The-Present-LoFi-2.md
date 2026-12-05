@@ -1,7 +1,7 @@
 # The Present (Lo-Fi) — v2 (real lo-fi jazz band, raw vocals)
 
 ## Audience Influence Reference
-`/Users/kt/Downloads/sophia-ost/The Present (Lo-Fi Chillhop) 5.wav`
+`refs/The Present (Lo-Fi Chillhop) 5.wav`
 
 **A v4.5 render.** It was generated on v4.5, before v5, v5.5 and v6. v6 was retrained on different data. **Read "The tempo drift" below before using it.** This render speeds up from about 83 to about 115 BPM over its second half.
 

@@ -1,7 +1,7 @@
 # Bitches Don't Speak — v3 (piano hook added, style matched to the render)
 
 ## Audience Influence Reference
-`/Users/kt/Downloads/sophia-ost/Bitches Don't Speak v2-3.wav`
+`refs/Bitches Don't Speak v2-3.wav`
 
 ## Style of Music field
 Fierce and triumphant, swaggering and untouchable, hard-driving trap at 161 BPM with relentless double-time hi-hats, a bouncy staccato piano hook looping every two bars and bright rolling trap hats over punchy bursting 808s, confident female rapper with sharp wordplay and constant ad-libs, group gang vocal chant answers on every hook line, orchestral string swells lifting the builds, the beat never drops to half-time, bright top-heavy mix with a lot of air, tight controlled low end, punchy transients, glossy radio-ready production, modern female trap anthem

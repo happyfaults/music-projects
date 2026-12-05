@@ -53,7 +53,7 @@ This update replaces the soul palette. Older notes below that mention horns, Rho
 The measurement tables below still mention the warble, because that's what the 2-1 render contains: its fast flutter is most likely the projector's frame clatter. If you want some flutter back without the phone association, add "with a fluttering tremolo" to the first "ahhh" tag.
 
 ## Audience Influence Reference
-`/Users/kt/Downloads/sophia-ost/Hide and Seek (5.5) 2-1.wav` (a v5.5 render)
+`refs/Hide and Seek (5.5) 2-1.wav` (a v5.5 render)
 
 **Unlike 1-2, this render runs to the end:** 5:10 with a clean fade. One thing to check by ear: the final chorus and outro may be squeezed (see "The ending" below).
 

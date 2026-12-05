@@ -1,6 +1,6 @@
 # Audience Influence Reference
 
-'/Users/kt/Downloads/sophia-ost/The Present (Lo-Fi Chillhop) 5.wav'
+'refs/The Present (Lo-Fi Chillhop) 5.wav'
 
 # Style
 

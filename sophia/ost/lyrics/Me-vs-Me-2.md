@@ -1,7 +1,7 @@
 # Me vs Me — v2 (style matched to the reference render)
 
 ## Audience Influence Reference Track
-`/Users/kt/Downloads/sophia-ost/Me vs Me V3 1 (Cover) V2-6_2.wav`
+`refs/Me vs Me V3 1 (Cover) V2-6_2.wav`
 
 ## Style of Music field
 Defiant and awakening, philosophical intensity building to triumph, confident deep male rap at 99 BPM, boom-bap drums opening out into trap hi-hats and 808 bass, lo-fi tape hiss and cassette static under cosmic synth pads, layered gang vocal ad-lib answers on every hook line, rising siren sweeps into the drops, glitch artefacts and vinyl noise, dark mid-forward mix, steady controlled low end, punchy transients, tape-warm and gritty, conscious hip-hop opening into a trap finale

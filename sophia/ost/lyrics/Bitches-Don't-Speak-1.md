@@ -1,6 +1,6 @@
 # Audience Influence Reference
 
-/Users/kt/Downloads/sophia-ost/Bitches\ Don\'t\ Speak\ v2-3.wav
+refs/Bitches\ Don\'t\ Speak\ v2-3.wav
 
 # Style
 

@@ -1,7 +1,7 @@
 # The Present (Ambient) — v2 (ambient electronica, real instruments where possible, raw vocal)
 
 ## Audience Influence Reference
-`/Users/kt/Downloads/sophia-ost/The Present [Ambient Electronica] 5.wav`
+`refs/The Present [Ambient Electronica] 5.wav`
 
 This was saved six minutes after the LoFi reference, so it's very likely a v4.5 render too. The same notes apply: don't extend or remix the old track itself, and keep Audio Influence moderate so v6 rebuilds the sound. **Unlike the LoFi render, this one does not drift**: it holds about 78 BPM from 2:00 to the end.
 

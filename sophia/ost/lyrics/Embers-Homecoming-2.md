@@ -1,9 +1,9 @@
 # Ember's Homecoming — v2 (real instruments, raw vocal)
 
 ## Audience Influence Reference
-Primary: `/Users/kt/Downloads/sophia-ost/Ember's Homecoming (V3) 7 (Cover) 5-1.wav`
+Primary: `refs/Ember's Homecoming (V3) 7 (Cover) 5-1.wav`
 
-Also listed in v1: `/Users/kt/Downloads/sophia-ost/Bodies on the Dance Floor (RISE UP Edit) (Cover) 1.wav`. **Recommended: don't use it here.** It's a different song in a different key and tempo, built on heavy drums and sub-bass (see the measurements below). Paired with this ballad, it would pull the render toward a dance track.
+Also listed in v1: `refs/Bodies on the Dance Floor (RISE UP Edit) (Cover) 1.wav`. **Recommended: don't use it here.** It's a different song in a different key and tempo, built on heavy drums and sub-bass (see the measurements below). Paired with this ballad, it would pull the render toward a dance track.
 
 ## Style of Music field
 Raw and intimate, introspective and cathartic, slow unhurried adagio piano ballad in B-flat major, a warm grand piano recorded close with soft pedal and hammer noise, a small real string section of cellos and violins with audible bow texture, raw unpolished female vocal, close-miked and dry, audible breaths, voice cracking with emotion, fragile in the verses and soaring open-throated on the choruses, fingerpicked acoustic guitar with string squeaks in the bridge, double bass and soft brushed drums entering in the second verse, starting as a near whisper and building to a full orchestral climax with timpani rolls and swelling strings, natural hall reverb, warm analog tape, recorded together in a wooden studio room, cinematic orchestral pop ballad

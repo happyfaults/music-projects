@@ -1,6 +1,6 @@
 # Audience Influence Reference
 
-'/Users/kt/Downloads/sophia-ost/Chosen Ones (No1 Anthem).wav'
+'refs/Chosen Ones (No1 Anthem).wav'
 
 # Style
 [Is_MAX_MODE: MAX](MAX) [QUALITY: MAX](MAX) [REAL_INSTRUMENTS: MAX](MAX)[DYNAMIC_VOCAL_STYLE] [MIX: STUDIO MASTER, WIDE STEREO]

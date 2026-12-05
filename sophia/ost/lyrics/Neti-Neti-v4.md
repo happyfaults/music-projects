@@ -1,7 +1,7 @@
 # Neti Neti — v4 (female lead, risers, matched to v5-4)
 
 ## Audience Influence Reference track
-`/Users/kt/Downloads/sophia-ost/Neti Neti v5-4.wav`
+`refs/Neti Neti v5-4.wav`
 
 ## Style of Music field
 Defiant and liberated, hypnotic chant energy building to triumph, hard-hitting club trap at 103 BPM, punching 808 bass and rapid rolling hi-hats, confident female rap with a conversational cadence and light auto-tune shimmer, group call-and-response chant answering every line, whispered reverb-heavy opening before the beat drops, endlessly rising Shepard-tone risers sweeping up into every drop and transition, synth pads and string swells entering late, bright mid-forward mix with crisp hats, 808 hitting in bursts rather than sustained, punchy transients, glossy radio-ready production, modern club hip-hop trap

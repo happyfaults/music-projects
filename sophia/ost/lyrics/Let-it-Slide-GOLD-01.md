@@ -1,6 +1,6 @@
 # Audience Influence Reference track
 
-'/Users/kt/Downloads/sophia-ost/Let is Slide (Drake_Uplift V5) 4.wav'
+'refs/Let is Slide (Drake_Uplift V5) 4.wav'
 
 # Style
 

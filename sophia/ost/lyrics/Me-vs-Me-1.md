@@ -1,6 +1,6 @@
 # Audience Influence Reference Track
 
-'/Users/kt/Downloads/sophia-ost/Me vs Me V3 1 (Cover) V2-6_2.wav'
+'refs/Me vs Me V3 1 (Cover) V2-6_2.wav'
 
 # Style
 

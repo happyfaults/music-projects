@@ -1,6 +1,6 @@
 # Audience Influence Reference
 
-'/Users/kt/Downloads/sophia-ost/Starlight Rising (We the Light Anthem).wav'
+'refs/Starlight Rising (We the Light Anthem).wav'
 
 # Styles
 uplifting hyperpop dance anthem, massive 808s and glitchy synths, huge cinematic choir drops, female rap verses with fierce delivery, ethereal layered vocals, worldbeat percussion, rebellious energy, euphoric build-ups, 115 BPM, emotional redemption arc, glowing neon production, TikTok-ready chant hooks, heels-dance choreography, 2026 viral goddess banger, epic trailer energy, sparkling synth arpeggios, distorted bass, angelic choir swells, futuristic yet soulful”

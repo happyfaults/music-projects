@@ -3,7 +3,7 @@
 Same approach as `Embers-Homecoming-2.md`, applied to the v3 lyrics. Those add a guitar solo, a drum-fill instrumental before the final chorus, and a different outro. The one deliberate change: **the bridge keeps its energy after the guitar solo.**
 
 ## Audience Influence Reference
-`/Users/kt/Downloads/sophia-ost/Ember's Homecoming (V4) 2.wav`
+`refs/Ember's Homecoming (V4) 2.wav`
 
 ## Style of Music field
 Raw and intimate, introspective and cathartic, slow unhurried adagio piano ballad in D minor, a warm grand piano recorded close with soft pedal and hammer noise, a small real string section of cellos and violins with audible bow texture, raw unpolished female vocal, close-miked and dry, audible breaths, voice cracking with emotion, fragile in the verses and soaring open-throated on the choruses, strummed acoustic guitar, double bass and soft brushed drums entering in the second verse, a soaring melodic electric guitar solo through a warm tube amp, the bridge staying at full power after the solo and climbing higher, starting as a near whisper and building to a full orchestral climax with timpani rolls and swelling strings, natural hall reverb, clear airy top end, recorded together in a wooden studio room, cinematic orchestral pop ballad

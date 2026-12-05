@@ -1,6 +1,6 @@
 # Audience Influence Reference
 
-'/Users/kt/Downloads/sophia-ost/Bridal Chamber (Tyla-style Gold) 1.wav'
+'refs/Bridal Chamber (Tyla-style Gold) 1.wav'
 
 # Style
 

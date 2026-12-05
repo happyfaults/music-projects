@@ -5,7 +5,7 @@ Built from `Embers-Homecoming-4.md`: same lyrics, same raw vocal and real-instru
 ## Audience Influence Reference
 **Recommended: no audio reference** for the first renders. This is a new style, and both Ember's references would pull it back toward the ballad.
 
-If you want one, use `/Users/kt/Downloads/sophia-ost/Ember's Homecoming (V3) 7 (Cover) 5-1.wav` (the v2 reference), not V4 2:
+If you want one, use `refs/Ember's Homecoming (V3) 7 (Cover) 5-1.wav` (the v2 reference), not V4 2:
 - V3-7 is already in **B♭ major**, the home key of this style.
 - V3-7 is the most dynamic render measured (18.7 dB).
 - V4 2 is in D minor, and it has the post-solo energy drop you don't want.

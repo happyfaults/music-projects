@@ -1,6 +1,6 @@
 # Audience Influence Reference
 
-/Users/kt/Downloads/sophia-ost/Let\'s\ be\ Ocean\ \(MIA_pig\)\ 1.wav
+refs/Let\'s\ be\ Ocean\ \(MIA_pig\)\ 1.wav
 
 # Style
 

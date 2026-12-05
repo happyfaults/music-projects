@@ -3,7 +3,7 @@
 Built from `Hide-n-Seek-6.md`. Same reference, lyrics, real instruments, raw vocal and studio guards. **The one change:** the words are rebalanced so the v6 model leads with the guitar. v6-wild already did this with v6's prompt; v6 brought the horns forward.
 
 ## Audience Influence Reference
-`/Users/kt/Downloads/sophia-ost/Hide and Seek (5.5) V6-3-12.wav`. The measurements and section map are in `Hide-n-Seek-6.md`.
+`refs/Hide and Seek (5.5) V6-3-12.wav`. The measurements and section map are in `Hide-n-Seek-6.md`.
 
 **Better option for v6:** use one of your **v6-wild renders where the guitar leads** as the reference instead. Clip 30–60 s where the guitar hook is clearly up front, at Audio Influence 50–60. v6 takes the instrument balance from the audio.
 

@@ -1,6 +1,6 @@
 # Audience Influence Reference
 
-'/Users/kt/Downloads/sophia-ost/Protest with Love (Supernova) V9-1 (V2-1) (Cover) 3.wav'
+'refs/Protest with Love (Supernova) V9-1 (V2-1) (Cover) 3.wav'
 
 # Style
 

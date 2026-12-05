@@ -1,6 +1,6 @@
 # Audience Influence Reference
 
-'/Users/kt/Downloads/sophia-ost/Hide and Seek (5.5) 1-2.wav'
+'refs/Hide and Seek (5.5) 1-2.wav'
 
 Generation was cut short - so there is final chorus and outro.
 We will regenerate to get a full track.

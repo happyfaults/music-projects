@@ -1,6 +1,6 @@
 # Audience Influence Reference
 
-'/Users/kt/Downloads/sophia-ost/Hide and Seek (5.5) V6-3-12.wav'
+'refs/Hide and Seek (5.5) V6-3-12.wav'
 
 
 # Style

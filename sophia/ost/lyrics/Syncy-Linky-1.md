@@ -1,6 +1,6 @@
 # Audience Influence Reference
 
-'/Users/kt/Downloads/sophia-ost/Syncy-Linky 1-.wav'
+'refs/Syncy-Linky 1-.wav'
 
 # Style
 

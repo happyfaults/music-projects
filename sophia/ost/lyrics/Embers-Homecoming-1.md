@@ -1,6 +1,6 @@
 # Audience Influence Reference
 
-/Users/kt/Downloads/sophia-ost/Ember\'s\ Homecoming\ \(V3\)\ 7\ \(Cover\)\ 5-1.wav '/Users/kt/Downloads/sophia-ost/Bodies on the Dance Floor (RISE UP Edit) (Cover) 1.wav'
+refs/Ember\'s\ Homecoming\ \(V3\)\ 7\ \(Cover\)\ 5-1.wav 'refs/Bodies on the Dance Floor (RISE UP Edit) (Cover) 1.wav'
 
 # Style
 

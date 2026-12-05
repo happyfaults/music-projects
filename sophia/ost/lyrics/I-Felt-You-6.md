@@ -1,7 +1,7 @@
 # I Felt You — v6 (piano demoted to a bed)
 
 ## Audience Influence Reference
-`/Users/kt/Downloads/sophia-ost/I Felt You.wav`
+`refs/I Felt You.wav`
 
 ## Style of Music field
 Raw and confessional, devastated turning to release, hushed and unhurried, slow-burning cinematic indie ballad in D minor, a low staccato cello ostinato in short detached bursts leading throughout, with piano only holding quiet sustained chords underneath it, low dark contralto female voice, chest-heavy and close-mic'd, rising to a full belt on the choruses, almost no drums, a bare heartbeat kick and trembling string section swelling underneath, string counter-melodies, heavy reverb around the voice, very dark mid-forward mix, almost no top-end air, low end in the bass register rather than the sub, near-silent verses opening into full orchestral choruses, cinematic orchestral ballad

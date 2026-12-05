@@ -66,7 +66,7 @@ Every change made to `Hide-n-Seek-3.md` after this file was written now applies 
 **Sub-bass caution, now stronger:** "808 bass" is no longer excluded, and 3-1 has the heaviest sub of any render (54%). Keep Audio Influence at **40–50**. If the low end turns trap-like, swap "trap hi-hats" for "808 bass" in Exclude Styles.
 
 ## Audience Influence Reference
-`/Users/kt/Downloads/sophia-ost/Hide and Seek (5.5) 3-1.wav` (a v5.5 render)
+`refs/Hide and Seek (5.5) 3-1.wav` (a v5.5 render)
 
 A complete render: 4:44 with a clean fade, and every section looks present (see the section map).
 

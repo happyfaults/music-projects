@@ -23,7 +23,7 @@ Suno gave the horns and brass the spotlight and pushed the guitar back. The fix 
 **If the horns still win:** move "horns and brass as rhythm only behind the guitar" even closer to the guitar phrase, or cut "triumphant horn stabs punctuating the anthemic choruses". Change one thing per render. **In Logic,** the guitar and horns usually land on separate stems, so you can ride the guitar stem up a few dB in the choruses.
 
 ## Audience Influence Reference
-`/Users/kt/Downloads/sophia-ost/Hide and Seek (5.5) V6-3-12.wav`
+`refs/Hide and Seek (5.5) V6-3-12.wav`
 
 The healthiest Hide and Seek render so far: balanced low end, steady tempo, human feel. The one thing to check is the ending (see the section map).
 

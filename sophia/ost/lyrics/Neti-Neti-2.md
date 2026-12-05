@@ -1,7 +1,7 @@
 # Neti Neti — v2 (style matched to the reference render)
 
 ## Audience Influence Reference track
-`/Users/kt/Downloads/sophia-ost/Neti Neti v5-1.wav`
+`refs/Neti Neti v5-1.wav`
 
 ## Style of Music field
 Defiant and liberated, hypnotic chant energy building to triumph, hard-hitting club trap at 103 BPM, deep punching 808 bass and rapid rolling hi-hats, confident male rap with a conversational cadence and light auto-tune shimmer, group call-and-response chant answering every line, whispered reverb-heavy opening before the beat drops, synth pads and string swells entering late, bright top-heavy mix with crisp hats, sub-heavy but controlled low end, punchy transients, glossy radio-ready production, modern club hip-hop trap

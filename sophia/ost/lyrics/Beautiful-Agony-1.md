@@ -1,6 +1,6 @@
 # Audience Influence Reference
 
-'/Users/kt/Downloads/sophia-ost/Beautiful Agony (Mayer-duet) 1.wav'
+'refs/Beautiful Agony (Mayer-duet) 1.wav'
 
 # Style
 

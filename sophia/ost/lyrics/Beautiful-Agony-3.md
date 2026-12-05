@@ -1,7 +1,7 @@
 # Beautiful Agony — v2 (duet declared, style matched to the render)
 
 ## Audience Influence Reference
-`/Users/kt/Downloads/sophia-ost/Beautiful Agony (Mayer-duet) 1.wav`
+`refs/Beautiful Agony (Mayer-duet) 1.wav`
 
 ## Style of Music field
 Aching and tender, poetic and reflective, hushed and unhurried, mid-tempo acoustic R&B ballad, soft fingerpicked acoustic guitar and warm upright bass, warm male lead with soulful delivery and gentle vibrato answered by a close female harmony voice singing with him on the hooks, light brushed drums and subtle string pads underneath, late-night confessional intimacy, close-mic'd and dry, warm dark mid-forward mix, low end sitting in the bass register rather than the sub, hushed verses opening out into fuller choruses, minimal processing, acoustic soul ballad

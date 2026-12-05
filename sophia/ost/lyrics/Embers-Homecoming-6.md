@@ -5,7 +5,7 @@ Built from `Embers-Homecoming-5.md`, the 1970s piano rock epic with female lead 
 ## Audience Influence Reference
 **Recommended: no audio reference.** Both Ember's references are ballads in 4/4 and would hold back the 6/8 explosion.
 
-If you want one for the tender opening only, use `/Users/kt/Downloads/sophia-ost/Ember's Homecoming (V3) 7 (Cover) 5-1.wav` at Audio Influence **25–35**, clipped from its quiet first verse (0:15–1:00). It's in B♭ major and holds 72 BPM.
+If you want one for the tender opening only, use `refs/Ember's Homecoming (V3) 7 (Cover) 5-1.wav` at Audio Influence **25–35**, clipped from its quiet first verse (0:15–1:00). It's in B♭ major and holds 72 BPM.
 
 ## Style of Music field
 Theatrical and cathartic, tender then explosive, a multi-part piano rock epic in B-flat major that opens as a patient tender 4/4 piano ballad, then breaks into a swinging 6/8 alt-rock explosion, raw unpolished female lead, close-miked, audible breaths, voice cracking, wailing high at the edge of a scream on the choruses, wordless wailing post-choruses at full power, a wall of multitracked female choir harmonies in call and response, heavily distorted electric guitars and huge acoustic drums, a grand piano at its heart, a singing guitar solo through a cranked valve amp, an operatic bridge at full intensity straight out of the solo, timpani and a gong, quiet-loud dynamics, punchy modern rock production with dense analog warmth, anthemic alternative pop rock opera

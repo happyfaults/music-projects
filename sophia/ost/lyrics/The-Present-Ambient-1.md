@@ -1,6 +1,6 @@
 # Audience Influence Reference
 
-'/Users/kt/Downloads/sophia-ost/The Present [Ambient Electronica] 5.wav'
+'refs/The Present [Ambient Electronica] 5.wav'
 
 # Style
 
