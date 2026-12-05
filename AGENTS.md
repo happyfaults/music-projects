@@ -20,6 +20,7 @@ AGENTS.md, CLAUDE.md          this protocol (CLAUDE.md imports this file)
 docs/                         signal-chain guide, prompt-doc template
 tools/check_prompt.py         field counts + rule check for prompt docs
 pyproject.toml, uv.lock       Python env for tools/ (uv, Python 3.12 via .python-version)
+tests/                        pytest tests, one test_<tool>.py per script in tools/
 <project>/README.md           project facts: voices, references, album notes
 <project>/<album>/lyrics/     seeds and prompt docs
 <project>/<album>/refs        symlink to reference audio (gitignored)
@@ -77,6 +78,11 @@ From `docs/suno-signal-chain.md`. The check script catches the ones marked ✓.
 
 - Run every script in `tools/` with **`uv run tools/<script>.py`**. uv uses the project's `.venv` (Python 3.12, pinned in `.python-version`), creating or syncing it if needed. Don't call `python3` directly: on this machine that is miniconda 3.10.
 - Add dependencies with `uv add <package>`. It updates `pyproject.toml` and `uv.lock`; commit both. Never `pip install` into `.venv`.
+- **Every script in `tools/` ships with tests** in `tests/test_<script>.py`, in the same change. A new rule, check or option gets a test that fails without it. A bug fix gets a regression test.
+  - Run `uv run pytest` before handing over or committing, and report the result. Don't commit with failing tests.
+  - Tests use small inline fixtures written to `tmp_path`. Never read or write `refs/` audio in tests. For audio tools, generate short signals (e.g. a click track at a known tempo, a sine at a known pitch) with numpy.
+  - Assert exact values where the tool is deterministic. A regression test against a real doc in the repo is fine when that doc is a finished version (finished versions are never edited).
+  - After writing a test, break the code once on purpose and confirm the test fails, so it isn't passing vacuously.
 - Python stays on 3.12 because audio libraries (librosa → numba) support new Python releases late.
 - In a sandboxed session, uv needs write access to its cache (`~/.cache/uv`). If uv fails with "Operation not permitted", that is the sandbox, not the project.
 
