@@ -11,13 +11,15 @@ This repo holds song lyrics and Suno prompts. Agents turn the user's lyrics and 
 
 Seeds and older docs are **inputs, not models**. Many contain patterns the signal chain retired (`[QUALITY: MAX]` tags, artist names, pinned BPM). Never copy those forward.
 
-The signal chain was last revised **12 Sep 2026** and says to re-check when Suno publishes a v6 prompting guide. If you learn of newer official Suno guidance, tell the user before relying on it. Don't edit the guide unless asked.
+The signal chain was last revised **4 Dec 2026** and says to re-check when Suno publishes a v6 prompting guide. If you learn of newer official Suno guidance, tell the user before relying on it. Don't edit the guide unless asked.
+
+**Third-party sources are graded** A–D with `docs/source-grading.md` (Suno's own pages are Official and outrank them). Every time the signal chain is re-researched, re-grade **all** third-party citations, not just new ones, and update the guide's *Third-party sources, graded* table with the date checked. Don't cite a third-party source in the guide without a grade.
 
 ## Layout
 
 ```
 AGENTS.md, CLAUDE.md          this protocol (CLAUDE.md imports this file)
-docs/                         signal-chain guide, prompt-doc template
+docs/                         signal-chain guide, prompt-doc template, source-grading rubric
 docs/plans/ISSUE-<N>/         spec, execution plan, evidence per issue (template: docs/plans/_template/)
 tools/check_prompt.py         field counts + rule check for prompt docs
 tools/measure_audio.py        tempo, key, tuning etc. of a reference render (librosa)
@@ -58,7 +60,7 @@ Current project: `catalog/sophia/` (see `catalog/sophia/README.md`). New project
 From `docs/suno-signal-chain.md`. The check script catches the ones marked ✓.
 
 - **Model v6, not v6-wild. Variety 0.** State both in Sliders.
-- **No real artist, band, producer or song names** in any field Suno sees (style, exclude, lyrics, including bracket tags). Suno v6 bans them. Describe the sound. Also no "<Name>-style" constructions (✓ warns on `-style` / "in the style of").
+- **No real artist, band, producer or song names** in any field Suno sees (style, exclude, lyrics, including bracket tags). Suno v6 reportedly bans them (unconfirmed by Suno; see the signal chain), and describing the sound is the better prompt anyway. Also no "<Name>-style" constructions (✓ warns on `-style` / "in the style of").
 - **Style field ≤ 1,000 characters** (✓). Write descriptive fragments joined by commas, front-weighted: the most important descriptor first.
   - No BPM numbers or numeric ranges (✓). Describe tempo with feel, genre and subdivision words; measured BPM goes in the measurement block.
   - No ALL-CAPS words (✓ warns), no quotation marks (✓), no second person or imperatives such as "make it soar" (✓ warns on "you/your").
